@@ -1,0 +1,96 @@
+CHENNAI FLOOD INTELLIGENCE DASHBOARD
+How To Run Instructions
+-----------------------------------
+
+This project is a Streamlit-based GIS Flood Intelligence Dashboard.
+It visualizes flood inundation points, drainage networks, ward boundaries,
+risk heatmaps, analytics, and an AI/ML-based flood prediction module.
+
+-----------------------------------
+1. SYSTEM REQUIREMENTS
+-----------------------------------
+
+- Windows / Linux / MacOS
+- Python 3.9 or higher installed
+- Internet connection (for map tiles)
+- Minimum 4 GB RAM recommended
+
+-----------------------------------
+2. PROJECT FOLDER STRUCTURE
+-----------------------------------
+
+After unzipping, the folder structure must look like this:
+
+Chennai Flood Dashboard/
+│
+├── app.py
+├── HowToRun.txt
+├── data/
+│   ├── inundation_points_with_wards.geojson
+│   ├── drainage_network.geojson
+│   └── chennai_wards_2022.geojson
+
+-----------------------------------
+3. INSTALL REQUIRED LIBRARIES
+-----------------------------------
+
+Open Command Prompt / Terminal inside the project folder and run:
+
+pip install streamlit geopandas folium streamlit-folium plotly scikit-learn numpy
+
+(If pip is not recognized, use: python -m pip install ...)
+
+-----------------------------------
+4. RUN THE APPLICATION
+-----------------------------------
+
+In the same project folder, run:
+
+python -m streamlit run app.py
+
+-----------------------------------
+5. OPEN IN BROWSER
+-----------------------------------
+
+After running the command, Streamlit will show:
+
+Local URL: http://localhost:8501
+
+Open this link in any web browser (Chrome recommended).
+
+-----------------------------------
+6. DASHBOARD FEATURES
+-----------------------------------
+
+- Ward-wise flood filtering
+- Drainage network visualization
+- Flood inundation points
+- Flood risk heatmap
+- Bottleneck (critical) locations
+- Analytics charts and tables
+- AI/ML flood depth prediction tab
+
+-----------------------------------
+7. STOP THE APPLICATION
+-----------------------------------
+
+To stop the dashboard:
+
+Press CTRL + C in the terminal.
+
+-----------------------------------
+8. TROUBLESHOOTING
+-----------------------------------
+
+If map does not load:
+- Check internet connection (map tiles require internet)
+
+If module not found error:
+- Re-run the pip install command
+
+If app crashes:
+- Ensure data files are present in the data folder
+
+-----------------------------------
+END OF FILE
+-----------------------------------

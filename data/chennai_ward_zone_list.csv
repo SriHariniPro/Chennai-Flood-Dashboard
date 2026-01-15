@@ -1,0 +1,201 @@
+Zone_No,Zone_Name,Ward_No,Ward_Name
+1,Thiruvottiyur,1,Kathivakkam
+1,Thiruvottiyur,2,Ennore
+1,Thiruvottiyur,3,Ernavoor
+1,Thiruvottiyur,4,Ajax
+1,Thiruvottiyur,5,Tiruvottiyur
+1,Thiruvottiyur,6,Kaladipet
+1,Thiruvottiyur,7,Rajakadai
+1,Thiruvottiyur,8,Kodungaiyur (West)
+1,Thiruvottiyur,9,Kodungaiyur (East)
+1,Thiruvottiyur,10,Dr. Radhakrishnan Nagar (North)
+1,Thiruvottiyur,11,Cheriyan Nagar (North)
+1,Thiruvottiyur,12,Jeeva Nagar (North)
+1,Thiruvottiyur,13,Cheriyan Nagar (South)
+1,Thiruvottiyur,14,Jeeva Nagar (South)
+2,Manali,15,Edyanchavadi
+2,Manali,16,Kadapakkam
+2,Manali,17,Theeyambakkam
+2,Manali,18,Manali
+2,Manali,19,Mathur
+2,Manali,20,Sanjeevirayanpet
+2,Manali,21,Grace Garden
+3,Madhavaram,22,Kavankarai
+3,Madhavaram,23,Puzhal
+3,Madhavaram,24,Puthagram
+3,Madhavaram,25,Kathirvedu
+3,Madhavaram,26,Lakshmipuram – Madhavaram
+3,Madhavaram,27,Assisi Nagar 9th St
+3,Madhavaram,28,Chinnasekkadu
+3,Madhavaram,29,Madhavaram
+3,Madhavaram,30,Ma-Po-Si Nagar
+3,Madhavaram,31,Royapuram
+3,Madhavaram,32,Singarathottam
+3,Madhavaram,33,Narayanappa Thottam
+4,Tondiarpet,34,Korukkupet
+4,Tondiarpet,35,Mottai Thottam
+4,Tondiarpet,36,Kumarasamy Nagar (South)
+4,Tondiarpet,37,Dr. Radhakrishnan Nagar (South)
+4,Tondiarpet,38,Kumarasamy Nagar (North)
+4,Tondiarpet,39,Vijayaragavalu Nagar (West)
+4,Tondiarpet,40,Tondiarpet
+4,Tondiarpet,41,Old Washermenpet
+4,Tondiarpet,42,Meenakshiammanpet
+4,Tondiarpet,43,Kondithope
+4,Tondiarpet,44,Sevenwells (North)
+4,Tondiarpet,45,Amman Koil
+4,Tondiarpet,46,Muthialpet
+4,Tondiarpet,47,Vallalseethakathi Nagar
+4,Tondiarpet,48,Kachaleeswarar Nagar
+5,Royapuram,49,Sevenwells (South)
+5,Royapuram,50,Sowcarpet
+5,Royapuram,51,Basin Bridge
+5,Royapuram,52,Vyasarpet (South)
+5,Royapuram,53,Vyasarpet (North)
+5,Royapuram,54,Perambur (North)
+5,Royapuram,55,Perambur (East)
+5,Royapuram,56,Elango Nagar
+5,Royapuram,57,Perambur (South)
+5,Royapuram,58,Thiru-Vi-Ka Nagar
+5,Royapuram,59,Wadia Nagar
+5,Royapuram,60,Dr. Sathyavanimuthu Nagar
+5,Royapuram,61,Pulianthope
+5,Royapuram,62,Dr. Besant Nagar
+5,Royapuram,63,Pedhunayakanpet
+6,Thiru-Vi-Ka Nagar,64,Perumal Koil Thottam
+6,Thiru-Vi-Ka Nagar,65,Thattankulam
+6,Thiru-Vi-Ka Nagar,66,Choolai
+6,Thiru-Vi-Ka Nagar,67,Poonga Nagar
+6,Thiru-Vi-Ka Nagar,68,Elephant Gate
+6,Thiru-Vi-Ka Nagar,69,Edapalayam
+6,Thiru-Vi-Ka Nagar,70,Agaram (North)
+6,Thiru-Vi-Ka Nagar,71,Sembiam
+6,Thiru-Vi-Ka Nagar,72,Siruvalloor
+6,Thiru-Vi-Ka Nagar,73,Nagammai Ammaiyar Nagar
+6,Thiru-Vi-Ka Nagar,74,Agaram (South)
+6,Thiru-Vi-Ka Nagar,75,Vidhudalai Gurusami Nagar
+6,Thiru-Vi-Ka Nagar,76,Ayanavaram
+6,Thiru-Vi-Ka Nagar,77,Nagammaiammaiyar Nagar (South)
+6,Thiru-Vi-Ka Nagar,78,Panneer Selvam Nagar
+7,Ambattur,79,Maraimalai Adigal Nagar
+7,Ambattur,80,Maraimalai Adigal Nagar (South)
+7,Ambattur,81,Purasawalkam
+7,Ambattur,82,Kolathur
+7,Ambattur,83,Villiwakkam (North)
+7,Ambattur,84,Villiwakkam (South)
+7,Ambattur,85,Virugambakkam (North)
+7,Ambattur,86,Anna Nagar (West)
+7,Ambattur,87,Anna Nagar (Central)
+7,Ambattur,88,Anna Nagar (East)
+7,Ambattur,89,Shenoy Nagar
+7,Ambattur,90,Kilpauk (North)
+7,Ambattur,91,Gangadeeswarar Koil
+7,Ambattur,92,Kilpauk (South)
+7,Ambattur,93,Amanjikarai (North)
+8,Anna Nagar,94,Amanjikarai (Central)
+8,Anna Nagar,95,Amanjikarai (West)
+8,Anna Nagar,96,Periyar Nagar (North)
+8,Anna Nagar,97,Periyar Nagar (West)
+8,Anna Nagar,98,Nungambakkam
+8,Anna Nagar,99,Adikesavapuram
+8,Anna Nagar,100,Nehru Nagar
+8,Anna Nagar,101,Chintadripet
+8,Anna Nagar,102,Komaleeswaranpet
+8,Anna Nagar,103,Balasubramanya Nagar
+8,Anna Nagar,104,Thiruvotteeswaranpet
+8,Anna Nagar,105,Natesan Nagar
+8,Anna Nagar,106,Chepauk
+8,Anna Nagar,107,Zambazaar
+8,Anna Nagar,108,Umaru Pulavar Nagar
+9,Teynampet,109,Triplicane
+9,Teynampet,110,Marina
+9,Teynampet,111,Krishnampet
+9,Teynampet,112,Bharathi Nagar
+9,Teynampet,113,Azad Nagar (North)
+9,Teynampet,114,Bharathidasan Nagar
+9,Teynampet,115,Azad Nagar (South)
+9,Teynampet,116,Vivekananda Puram
+9,Teynampet,117,Ajnugam Ammaiyar Nagar
+9,Teynampet,118,Kosappet
+9,Teynampet,119,Pattalam
+9,Teynampet,120,Anbazhagan Nagar
+9,Teynampet,121,Perumalpet
+9,Teynampet,122,Kannappar Nagar
+9,Teynampet,123,Pattalam
+9,Teynampet,124,Chetpet
+9,Teynampet,125,Egmore
+9,Teynampet,126,Pudupet
+10,Kodambakkam,127,Ko-Su-Mani Nagar
+10,Kodambakkam,128,Nakeerar Nagar
+10,Kodambakkam,129,Thousand Lights
+10,Kodambakkam,130,Azhagiri Nagar
+10,Kodambakkam,131,Amir Mahal
+10,Kodambakkam,132,Royapettah
+10,Kodambakkam,133,Teynampet
+10,Kodambakkam,134,Sathyamurthy Nagar
+10,Kodambakkam,135,Alwarpet (North)
+10,Kodambakkam,136,Alwarpet (South)
+10,Kodambakkam,137,Vadapalani (West)
+10,Kodambakkam,138,Vadapalani (East)
+10,Kodambakkam,139,Kalaivanar Nagar
+10,Kodambakkam,140,Navalar Nedunchezian Nagar (West)
+10,Kodambakkam,141,Navalar Nedunchezian Nagar (East)
+10,Kodambakkam,142,Ashok Nagar
+11,Valasaravakkam,143,M.G.R. Nagar
+11,Valasaravakkam,144,Kamaraj Nagar (North)
+11,Valasaravakkam,145,Kamaraj Nagar (South)
+11,Valasaravakkam,146,Thyagaraya Nagar
+11,Valasaravakkam,147,Rajaji Nagar
+11,Valasaravakkam,148,Virugambakkam (South)
+11,Valasaravakkam,149,Saligramam
+11,Valasaravakkam,150,Kodambakkam (North)
+11,Valasaravakkam,151,Kodambakkam (South)
+11,Valasaravakkam,152,Saidapet
+11,Valasaravakkam,153,Kumaran Nagar (North)
+11,Valasaravakkam,154,Kumaran Nagar (South)
+11,Valasaravakkam,155,Saidapet (West)
+12,Alandur,156,Kalaingar Karunanidhi Nagar
+12,Alandur,157,V O C Nagar
+12,Alandur,158,G D Naidu Nagar (East)
+12,Alandur,159,G. D Naidu Nagar (West)
+12,Alandur,160,Guindy (West)
+12,Alandur,161,Guindy (East)
+12,Alandur,162,Beemannapettai
+12,Alandur,163,Thiruvalluvar Nagar
+12,Alandur,164,Madavaperumal Puram
+12,Alandur,165,Karaneeswarpuram
+12,Alandur,166,Santhome
+12,Alandur,167,Mylapore
+13,Adyar,170,Avvai Nagar (South)
+13,Adyar,171,Raja Annamalai Puram
+13,Adyar,172,Avvai Nagar (North)
+13,Adyar,173,Adyar (West)
+13,Adyar,174,Adyar (East)
+13,Adyar,175,Velachery
+13,Adyar,176,Thiruvanmiyur (West)
+13,Adyar,177,Thiruvanmiyur (East)
+13,Adyar,178,Besant Nagar
+13,Adyar,179,Urur
+13,Adyar,180,Adampakkam
+13,Adyar,181,Velachery West
+13,Adyar,182,Gandhi Salai
+14,Perungudi,168,Taramani
+14,Perungudi,169,Ullagaram
+14,Perungudi,183,Puzhuthivakkam
+14,Perungudi,184,Kottivakkam
+14,Perungudi,185,Pallikaranai
+14,Perungudi,186,Palavakkam
+14,Perungudi,187,Madipakkam
+14,Perungudi,188,Jaladianpet
+14,Perungudi,189,Neelangarai
+14,Perungudi,190,Thoraipakkam
+14,Perungudi,191,Injambakkam
+15,Sholinganallur,192,Karapakkam
+15,Sholinganallur,193,Sholinganallur
+15,Sholinganallur,194,Uthandi
+15,Sholinganallur,195,Semmancheri
+15,Sholinganallur,196,Navalur
+15,Sholinganallur,197,Siruseri
+15,Sholinganallur,198,Kelambakkam
+15,Sholinganallur,199,Sithalapakkam
+15,Sholinganallur,200,Medavakkam

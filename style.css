@@ -1,0 +1,17 @@
+body {
+    background-color: #0e1117;
+    color: white;
+}
+
+.title {
+    text-align: center;
+    color: #00c0ff;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.footer {
+    text-align: center;
+    color: gray;
+    margin-top: 20px;
+}
